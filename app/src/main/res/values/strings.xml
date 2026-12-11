@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">SMS-кнопка</string>
+    <string name="app_subtitle">Одно нажатие — одно подтверждённое SMS</string>
+
+    <!-- Экран настроек -->
+    <string name="settings_recipient_title">Получатель</string>
+    <string name="settings_client_label">Имя клиента</string>
+    <string name="settings_client_helper">Показывается в окне подтверждения</string>
+    <string name="settings_phone_label">Номер телефона</string>
+    <string name="settings_phone_helper">Можно с пробелами и дефисами — сохранится в формате +7…</string>
+    <string name="settings_message_title">Текст сообщения</string>
+    <string name="settings_message_label">Сообщение</string>
+    <string name="counter_format">Символов: %1$d · SMS: %2$d</string>
+    <string name="error_phone">Введите корректный номер: 6–15 цифр</string>
+    <string name="error_message">Введите текст сообщения</string>
+    <string name="error_message_too_long">Слишком длинное сообщение: максимум %1$d символов</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_test">Проверить отправку</string>
+    <string name="saved">Настройки сохранены</string>
+
+    <!-- Разрешение -->
+    <string name="permission_title">Разрешение на SMS</string>
+    <string name="permission_granted_status">Разрешено. Приложение может отправлять SMS после подтверждения.</string>
+    <string name="permission_denied_status">Пока не разрешено. Без этого разрешения SMS не отправится.</string>
+    <string name="permission_ok_button">Разрешено</string>
+    <string name="btn_grant">Разрешить</string>
+    <string name="btn_allow">Разрешить</string>
+    <string name="permission_granted">Разрешение на SMS выдано</string>
+    <string name="permission_denied">Без разрешения на SMS отправка не сработает</string>
+    <string name="permission_rationale_title">Нужно разрешение на SMS</string>
+    <string name="permission_rationale_message">Приложение отправляет SMS только после вашего подтверждения. Разрешение нужно, чтобы отправить сообщение на указанный номер.</string>
+    <string name="permission_settings_title">Разрешение отключено</string>
+    <string name="permission_settings_message">Откройте настройки приложения и включите разрешение «SMS», иначе отправка работать не будет.</string>
+    <string name="btn_open_settings">Открыть настройки</string>
+
+    <!-- Виджет -->
+    <string name="widget_section_title">Виджет-иконка на главном экране</string>
+    <string name="widget_section_text">Кнопка размером с иконку встаёт в общий ряд приложений. Нажатие открывает окно подтверждения — SMS уходит только после «Отправить».</string>
+    <string name="btn_pin_widget">Добавить виджет</string>
+    <string name="widget_pin_requested">Система предложит разместить иконку на главном экране</string>
+    <string name="widget_pin_dialog_title">Как добавить виджет</string>
+    <string name="widget_pin_manual">Удерживайте палец на свободном месте главного экрана → «Виджеты» → найдите «SMS-кнопка» → перетащите иконку на экран.</string>
+
+    <string name="widget_name">SMS-кнопка</string>
+    <string name="widget_description">Кнопка размером с иконку: отправка SMS с подтверждением</string>
+    <string name="widget_short_label">SMS</string>
+    <string name="widget_not_configured_title">Настройте SMS-кнопку</string>
+    <string name="widget_content_description">%1$s, %2$s. Нажмите, чтобы отправить SMS.</string>
+
+    <!-- Подсказки -->
+    <string name="how_it_works_title">Как это работает</string>
+    <string name="how_it_works_text">1. Укажите имя клиента, номер телефона и текст сообщения.\n2. Добавьте виджет-иконку на главный экран.\n3. Нажмите иконку — приложение покажет, кому и что отправит.\n4. Подтвердите — SMS уйдёт.</string>
+    <string name="note_title">Важно</string>
+    <string name="note_text">SMS отправляется с вашего номера и может быть платным по тарифу оператора. Приложение ничего не отправляет без подтверждения и не передаёт данные третьим лицам.</string>
+
+    <!-- Окно подтверждения -->
+    <string name="dialog_title">Отправить SMS?</string>
+    <string name="dialog_subtitle">Проверьте получателя и текст</string>
+    <string name="dialog_client_label">Клиент</string>
+    <string name="dialog_phone_label">Номер</string>
+    <string name="dialog_message_label">Текст</string>
+    <string name="dialog_hint">SMS уйдёт сразу после нажатия «Отправить». Отправка может быть платной.</string>
+    <string name="btn_send">Отправить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="sending">Отправка…</string>
+    <string name="unknown_client">Без имени</string>
+    <string name="parts_info">%1$d SMS · %2$d симв.</string>
+    <string name="sent_to">SMS отправлено на %1$s</string>
+    <string name="send_failed_title">Не удалось отправить</string>
+    <string name="send_failed_message">Проверьте номер, сигнал сети и разрешение на SMS.</string>
+
+</resources>
